@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ew-extensions",
+  "version": "1.0.0",
+  "description": "Build and ship Experience Workspace (EW) extensions: library panels, Prepare dialogs, fullscreen apps, third-party connectors, Marketplace listings and demo videos.",
+  "author": { "name": "Vipul Tiwari" },
+  "repository": "https://github.com/vipult2022/agent-skills",
+  "license": "Apache-2.0",
+  "keywords": ["aem", "edge-delivery-services", "experience-workspace", "da-live", "extensions"]
+}

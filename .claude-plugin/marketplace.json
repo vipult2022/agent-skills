@@ -1,0 +1,24 @@
+{
+  "name": "vipult2022-skills",
+  "owner": {
+    "name": "Vipul Tiwari"
+  },
+  "metadata": {
+    "description": "Agent Skills for AEM Edge Delivery Services and Experience Workspace development",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ew-extensions",
+      "source": "./plugins/ew-extensions",
+      "description": "Build and ship Experience Workspace (EW) extensions: library panels, Prepare dialogs, fullscreen apps, third-party connectors, Marketplace listings and demo videos.",
+      "version": "1.0.0",
+      "category": "development",
+      "keywords": ["aem", "edge-delivery-services", "experience-workspace", "da-live", "extensions"],
+      "author": { "name": "Vipul Tiwari" },
+      "homepage": "https://github.com/vipult2022/agent-skills/tree/main/plugins/ew-extensions",
+      "repository": "https://github.com/vipult2022/agent-skills",
+      "license": "Apache-2.0"
+    }
+  ]
+}
