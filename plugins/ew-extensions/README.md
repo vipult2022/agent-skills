@@ -19,7 +19,7 @@ These two [Agent Skills](https://agentskills.io) package everything learned from
 
 ## What you get
 
-- **Rules from real bugs:** 20 golden rules covering SDK timing, token refresh, cursor and block limits, stale drafts, safe writes and secrets.
+- **Rules from real bugs:** 22 golden rules covering SDK timing, token refresh and origin checks, cursor and block limits, stale drafts, safe writes, layout shift, worker write access and secrets.
 - **12 reference docs**, loaded only when a task needs them: SDK events, config sheets, document HTML, live block editing, DA/AEM APIs, the worker proxy, third-party recipes, generic design, UI patterns, testing, gotchas, and what is and isn't possible.
 - **A one-command starter.** It creates a working panel with demo mode, a setup screen, tests, a README and an optional secure worker.
 - **A pre-ship checker.** It catches a late SDK import, a missing timeout fallback, leaked secrets, files served by mistake, a wrong image size and README gaps.
